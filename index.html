@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="background/backgroundStyle.css">
+    <link rel="stylesheet" href="styleSheet.css">
+    <link rel="stylesheet" href="mobile.css">
+    <!-- Website Font Style -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Technical Skills Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <!-- Info-Blocks Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Christoph-VC</title>
+</head>
+<body>
+
+    <!-- Impliment Background  -->
+    <canvas id="particle-canvas"></canvas>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="#home" class="><span class="nav-label">Home</span></a>
+        <a href="#about"><span class="nav-label">About</span></a>
+        <a href="#timeline"><span class="nav-label">Timeline</span></a>
+        <a href="#projects-showcase"><span class="nav-label">Projects</span></a>
+        <a href="#certifications"><span class="nav-label">Certifications</span></a>
+        <a href="#contact-information"><span class="nav-label">Certifications</span></a>
+    </nav>
+
+    <main class="content">
+        <!-- Home Section -->
+        <div id="home">
+            <div class="home-left">
+                <div class="home-text">
+                    <h1>Hi, I'm <span class="highlight-name">Christoph Van Jaarsveld</span></h1>
+                    <h2>a <span id="typing-text"></span></h2>
+                    <p>Final-year BSc Information Technology student specializing in Computer Science and
+                        Information Systems. Passionate about software development, web technologies, and
+                        creating intuitive user experiences. Currently expanding my skills through hands-on projects,
+                        university coursework, and Acumatica development.
+                    </p>
+                </div>
+                <div class="home-buttonLinks">
+                    <button id="btnCV" class="buttons">Download CV</button>
+                    <button id="btnGitHub" class="buttons">GitHub</button>
+                    <button id="btnLinkedIn" class="buttons">LinkedIn</button>
+                </div>
+            </div>
+            <div class="home-right">
+                <div class="home-picture">
+                    <img src="images/profilePic.jpeg" alt="My Profile Picture">
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <div id="about">
+            <!-- About left section-->
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>My interest in technology started with a passion for gaming, which naturally 
+                    grew into a fascination with how software is designed and built. Today, I'm a final-year
+                    BSc Information Technology student specializing in Computer Science and Information Systems, constantly looking for opportunities to learn, improve, and
+                    create meaningful software. I enjoy solving problems through code and take pride in producing clean,
+                    well-structured work. I'm always eager to explore new technologies and expand my skills through hands-on projects and continuous learning.</br></br>
+                    
+                    Outside of technology, I enjoy playing golf, tennis, squash, and fishing, as well as spending time with friends and family. I also have a passion for music and enjoy
+                    playing the guitar in my free time.
+                </p>
+            </div>
+
+            <!-- About right side -->
+            <div class="about-infoBlocks">
+                <div class="info-blocks">
+                    <i class="fa-solid fa-location-dot icon"></i>
+                    <h3>Location</h3>
+                    <p>Aliwal North - Eastern Cape</p>
+                </div>
+                <div class="info-blocks">
+                    <i class="fa-solid fa-graduation-cap icon"></i>
+                    <h3>Education</h3>
+                    <p>BSc. IT</p>
+                </div>
+                <div class="info-blocks">
+                    <i class="fa-solid fa-language icon"></i>
+                    <h3>Languages</h3>
+                    <p>English</p>
+                    <p>Afrikaans</p>
+                </div>
+                <div class="info-blocks">
+                    <i class="fa-solid fa-briefcase icon"></i>
+                    <h3>Currently</h3>
+                    <p>AppSolve - Junior Trainee</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Timeline-->
+        <div id="timeline">
+            <h2>My Journey</h2>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>2024</h3>
+                    <p>Started BSc Information Technology</p>
+                    <ul class="timeline-list">
+                        <li>Programming Fundamentals</li>
+                        <li>Statistics & Mathematics</li>
+                        <li>Accounting & Business</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>2025</h3>
+                    <p>Core Software Development</p>
+                    <ul class="timeline-list">
+                        <li>Object-Oriented Programming</li>
+                        <li>Data Structures & Algorithms</li>
+                        <li>Systems Analysis & Design</li>
+                        <li>Information Security</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>2026</h3>
+                    <p>Specialization & Industry</p>
+                    <ul class="timeline-list">
+                        <li>Artificial Intelligence</li>
+                        <li>Databases</li>
+                        <li>Operating Systems</li>
+                        <li>Computer Networks</li>
+                        <li>Junior Trainee @ APPSolve</li>
+                        <li>Acumatica Development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    
+
+     <!-- Project Showcase -->
+        <div id="projects-showcase">
+            <h2>Projects Showcase</h2>
+            <div class="project">
+                <h3>Calculator</h3>
+                <p>Developed a desktop calculator application using C# and Windows Forms, featuring both basic and advanced mathematical operations.
+                    The application includes dynamic display scaling, calculation history, input validation, and comprehensive error handling to provide
+                    a reliable user experience.
+                </p>
+                <button id="btnGitCalc" class="btnProject">GitHub</button>
+            </div>
+            <div class="project">
+                <h3>Tic Tac Toe Game</h3>
+                <p>Developed a local two player Tic Tac Toe desktop game using C# and Windows Forms, featuring
+                   turn-based gameplay, automatic win and draw detection, persistent score tracking, and intuitive game controls. The project
+                   demonstrates object-oriented programming principles, event-driven development and structured game logic.
+                </p>
+                <button id="btnGitTicTac" class="btnProject">GitHub</button>
+            </div>
+            <div class="project">
+                <h3>Network Planner</h3>
+                <p>Developed Network Planner, a web-based IP addressing toolkit using C# and ASP.NET Web Forms. The
+                   application streamlines subnet calculations, VLSM network planning and binary IP visualization through an intuitive, terminal-inspired
+                   interface, demonstrating strong knowledge of networking concepts and backend application development.
+                </p>
+                <button id="btnGitNetwork" class="btnProject">GitHub</button>
+            </div>
+            <div class="project">
+                <h3>Paws & Claws Rescue</h3>
+                <p>Led a team in designing and developing a relational database system for a fictional animal rescue organization,
+                   translating business requirements into a scalable database solution. The project involved database modeling,
+                   normalization, Oracle SQL implementation, performance optimization and complex querying to support efficient data
+                   management and reporting.
+                </p>
+                <button id="btnGitPawsClaws" class="btnProject">GitHub</button>
+            </div>
+        </div>
+
+        <!-- Technical Skills-->
+        <div id="technical-skills">
+            <h2>Technical Skills</h2>
+
+            <div class="tech-grid">
+
+                <div class="tech-block">
+                    <i class="devicon-python-plain colored"></i>
+                    <h3>Python</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-pandas-plain colored"></i>
+                    <h3>Pandas</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-cplusplus-plain colored"></i>
+                    <h3>C++</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-csharp-plain colored"></i>
+                    <h3>C#</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-dot-net-plain colored"></i>
+                    <h3>.NET WinForms</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-dotnetcore-plain colored"></i>
+                    <h3>ASP.NET Web Forms</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-java-plain colored"></i>
+                    <h3>Java</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-html5-plain colored"></i>
+                    <h3>HTML</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-css3-plain colored"></i>
+                    <h3>CSS</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-javascript-plain colored"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="tech-block">
+                    <i class="devicon-oracle-original colored"></i>
+                    <h3>Oracle SQL Developer</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-microsoftsqlserver-plain colored"></i>
+                    <h3>SQL SMS</h3>
+                </div>
+
+                <div class="tech-block">
+                    <i class="devicon-git-plain colored"></i>
+                    <h3>Git</h3>
+                </div>
+
+                <div class="tech-block">
+                     <i class="devicon-github-original"></i>
+                    <h3>GitHub</h3>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Certifications -->
+        <div id="certifications">
+            <h2>Certifications</h2>
+
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <a href="images/ethicalHackCert.jpg" target="_blank">
+                        <img src="images/ethicalHackCert.jpg" alt="Ethical Hacking Certification" class="cert-picture">
+                    </a>
+                    <div class="cert-description">
+                        <h3>Udemy: Ethical Hacking Course</h3>
+                        <p>
+                            Completed a comprehensive Python-based Ethical Hacking course covering penetration testing fundamentals,
+                            vulnerability assessment, network security and the development of custom security tools using Python
+                            and Kali Linux.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Contact Information -->
+         <div id="contact-information">
+            <h2>Get In Touch</h2>
+
+            <div class="contact-grid">
+                <a href="mailto:christophvj08@gmail.com">
+                    <div class="contact-card">
+                        <h3>Email Address</h3>
+                        <button class="btnContact">christophvj08@gmail.com</button>
+                    </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/christoph-van-jaarsveld-7b939231a/" target="_blank">
+                    <div class="contact-card">
+                        <h3>LinkedIn</h3>
+                        <button class="btnContact">View LinkedIn</button>
+                    </div>
+                </a>
+            </div>
+         </div>
+                
+    </main>
+    
+    <script src="script.js"></script>
+    <script src="background/backgroundScript.js"></script> 
+    <script src="components/typingAnimation.js"></script>
+</body>
+</html>

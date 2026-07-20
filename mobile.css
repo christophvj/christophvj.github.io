@@ -1,0 +1,401 @@
+
+/* Dedicated stylesheet for small mobile screens screens */
+
+
+
+/* ============================================================= */
+/* Tablets & large phones (768px)                                */
+/* ============================================================= */
+@media (max-width: 768px) {
+
+    /*==================================*/
+    /* Top Navigationbar */
+    /*==================================*/
+    .navbar {
+        gap: 20px;
+        padding: 12px 18px;
+        top: 12px;
+        max-width: 94vw;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .navbar a {
+        padding: 5px 8px;
+        font-size: 0.85rem;
+    }
+
+    /*==================================*/
+    /* Section Spacing */
+    /*==================================*/
+    #home,
+    #about,
+    #timeline,
+    #projects-showcase,
+    #technical-skills,
+    #certifications,
+    #contact-information {
+        padding: 50px 20px;
+    }
+
+    /*==================================*/
+    /* Home Section */
+    /*==================================*/
+    #home {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 25px;
+        margin-top: 120px;
+    }
+
+    .home-left {
+        width: 100%;
+    }
+
+    .home-text h1 {
+        font-size: 2rem;
+    }
+
+    .home-text h2 {
+        font-size: 1.3rem;
+    }
+
+    .home-text p {
+        font-size: 0.95rem;
+        padding: 18px;
+    }
+
+    .home-buttonLinks {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .buttons {
+        font-size: 0.9rem;
+        padding: 0.7em 1.6em;
+    }
+
+    .home-picture {
+        width: 220px;
+        height: 220px;
+    }
+
+    /*==================================*/
+    /* About Section */
+    /*==================================*/
+    #about {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .about-text h2 {
+        font-size: 2rem;
+    }
+
+    .about-text p {
+        font-size: 0.95rem;
+        padding: 18px;
+    }
+
+    .about-infoBlocks {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .info-blocks {
+        width: 100%;
+        height: auto;
+        min-height: 150px;
+        padding: 15px;
+    }
+
+    .info-blocks h3 {
+        font-size: 1rem;
+    }
+
+    .info-blocks p {
+        font-size: 0.9rem;
+    }
+
+    /*==================================*/
+    /* Timeline Section */
+    /*==================================*/
+    #timeline {
+        padding: 0 20px;
+    }
+
+    #timeline h2 {
+        font-size: 2rem;
+        margin-bottom: 35px;
+    }
+
+    .timeline-item {
+        gap: 15px;
+        margin-bottom: 35px;
+    }
+
+    .timeline-content {
+        min-width: 0;
+    }
+
+    .timeline-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .timeline-content p {
+        font-size: 1.1rem;
+        padding: 15px 15px 8px 15px;
+    }
+
+    .timeline-list {
+        padding: 0 15px 15px 30px;
+    }
+
+    .timeline-list li {
+        font-size: 0.9rem;
+    }
+
+    /*==================================*/
+    /* Project Section */
+    /*==================================*/
+    #projects-showcase {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 60px auto;
+    }
+
+    #projects-showcase h2 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    .project {
+        padding: 20px;
+    }
+
+    .project h3 {
+        font-size: 1.3rem;
+    }
+
+    .project p {
+        font-size: 0.95rem;
+    }
+
+    .btnProject {
+        font-size: 0.9rem;
+        padding: 0.7em 1.6em;
+    }
+
+    /*==================================*/
+    /* Technical Skills Section */
+    /*==================================*/
+    #technical-skills {
+        padding: 50px 20px;
+    }
+
+    #technical-skills h2 {
+        font-size: 2rem;
+        margin-bottom: 35px;
+    }
+
+    .tech-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    .tech-block:nth-child(13),
+    .tech-block:nth-child(14) {
+        grid-column: auto;
+    }
+
+    .tech-block {
+        width: 100%;
+        height: 140px;
+    }
+
+    .tech-block i {
+        font-size: 40px;
+    }
+
+    .tech-block h3 {
+        font-size: 0.95rem;
+    }
+
+    /*==================================*/
+    /* Certification Section */
+    /*==================================*/
+    #certifications {
+        padding: 50px 20px;
+    }
+
+    #certifications h2 {
+        font-size: 2rem;
+        margin-bottom: 35px;
+    }
+
+    .cert-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cert-card {
+        width: 100%;
+    }
+
+    .cert-picture {
+        height: 220px;
+    }
+
+    .cert-description {
+        padding: 20px;
+    }
+
+    .cert-description h3 {
+        font-size: 1.1rem;
+    }
+
+    .cert-description p {
+        font-size: 0.9rem;
+    }
+
+    /*==================================*/
+    /* Contact Information Section */
+    /*==================================*/
+    #contact-information {
+        padding: 50px 20px;
+    }
+
+    #contact-information h2 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    .contact-grid {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-card {
+        padding: 20px;
+    }
+
+    .contact-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .btnContact {
+        font-size: 0.9rem;
+        padding: 0.7em 1.6em;
+    }
+}
+
+
+/* ============================================================= */
+/* Small phones (480px) */
+/* ============================================================= */
+@media (max-width: 480px) {
+
+    .navbar {
+        gap: 12px;
+        padding: 10px 14px;
+    }
+
+    .navbar a {
+        font-size: 0.75rem;
+        padding: 4px 6px;
+    }
+
+    #home,
+    #about,
+    #timeline,
+    #projects-showcase,
+    #technical-skills,
+    #certifications,
+    #contact-information {
+        padding: 40px 15px;
+    }
+
+    .home-text h1 {
+        font-size: 1.6rem;
+    }
+
+    .home-text h2 {
+        font-size: 1.1rem;
+    }
+
+    .home-text p {
+        font-size: 0.9rem;
+        padding: 14px;
+    }
+
+    .home-picture {
+        width: 160px;
+        height: 160px;
+    }
+
+    .about-text h2 {
+        font-size: 1.7rem;
+    }
+
+    .about-infoBlocks {
+        grid-template-columns: 1fr;
+    }
+
+    #timeline h2 {
+        font-size: 1.7rem;
+    }
+
+    .timeline-content h3 {
+        font-size: 1.2rem;
+    }
+
+    .timeline-content p {
+        font-size: 1rem;
+    }
+
+    #projects-showcase h2 {
+        font-size: 1.7rem;
+    }
+
+    .project h3 {
+        font-size: 1.2rem;
+    }
+
+    #technical-skills h2 {
+        font-size: 1.7rem;
+    }
+
+    .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .tech-block {
+        height: 120px;
+    }
+
+    .tech-block i {
+        font-size: 34px;
+    }
+
+    #certifications h2 {
+        font-size: 1.7rem;
+    }
+
+    .cert-picture {
+        height: 180px;
+    }
+
+    #contact-information h2 {
+        font-size: 1.7rem;
+    }
+
+    .contact-card h3 {
+        font-size: 1.1rem;
+    }
+}

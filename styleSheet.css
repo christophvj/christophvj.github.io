@@ -99,7 +99,7 @@ body {
     font-size: 1.1rem;
     color: #CBD5E1;
 
-    background: #1E293B;
+    background: #111827;
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-left: 4px solid #F3C301;
     border-radius: 20px;
@@ -186,7 +186,7 @@ body {
     line-height: 1.8;
     color: #CBD5E1;
 
-    background: #1E293B;
+    background: #111827;
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-left: 4px solid #F3C301;
     border-radius: 20px;
@@ -214,7 +214,7 @@ body {
     border-radius: 20px;
     overflow: hidden;
 
-    background: #1E293B;
+    background: #111827;
     border: 1px solid rgba(255, 255, 255, 0.08);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -341,7 +341,7 @@ body {
 
 .timeline-content p,
 .timeline-list {
-    background: #1E293B;
+    background: #111827;
     border-left: 4px solid #F3C301;
 }
 
@@ -377,7 +377,7 @@ body {
 }
 
 .project {
-    background: #1E293B;
+    background: #111827;
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-top: 4px solid #F3C301;
     border-radius:  20px;
@@ -567,7 +567,7 @@ body {
     color: #F8FAFC;
 }
 .cert-description {
-    background: #1E293B;
+    background: #111827;
     border-top: 1px solid rgba(255, 255, 255, 0.08);
     padding: 30px;
     text-align: left;
@@ -612,7 +612,7 @@ body {
 }
 
 .contact-card {
-    background: #1E293B;
+    background: #111827;
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 20px;
     padding: 30px;

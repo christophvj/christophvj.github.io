@@ -301,13 +301,7 @@
 @media (max-width: 480px) {
 
     .navbar {
-        gap: 12px;
-        padding: 10px 14px;
-    }
-
-    .navbar a {
-        font-size: 0.75rem;
-        padding: 4px 6px;
+        display: none;
     }
 
     #home,
@@ -343,9 +337,46 @@
     }
 
     .about-infoBlocks {
-        grid-template-columns: 1fr;
+        display: grid;
+        grid-template-columns:repeat(2, 1fr);
+        gap: 40px;
+        width: 80%;
     }
 
+    .about-infoBlocks .info-blocks:nth-child(2) {
+        transform: translateY(1px);   /* Makes top right square level */
+    }
+    .info-blocks {
+        padding: 10px 8px;
+        min-height: 95px;
+        border-radius: 10px;
+    }
+
+    /* Heading */
+    .info-blocks h3{
+    font-size:0.8rem;
+    margin-bottom:3px;
+    }
+
+    /* Text */
+    .info-blocks p{
+    font-size:0.65rem;
+    line-height:1.25;
+    margin:1px 0;
+    }
+    
+    #timeline {
+        margin-left: 10%;
+    }
+    #timeline::before{
+        left: 27px;
+        top: 110px;
+        width: 2px;
+    }
+
+    .timeline-item {
+        width: 80%;
+    }
     #timeline h2 {
         font-size: 1.7rem;
     }
@@ -358,6 +389,10 @@
         font-size: 1rem;
     }
 
+
+    #projects-showcase {
+        width: 90%;
+    }
     #projects-showcase h2 {
         font-size: 1.7rem;
     }
@@ -372,6 +407,7 @@
 
     .tech-grid {
         grid-template-columns: repeat(2, 1fr);
+        margin-right: 27px;
         gap: 12px;
     }
 
@@ -383,12 +419,22 @@
         font-size: 34px;
     }
 
+    #certifications {
+        margin-left: 35px;
+        width: 80%;
+    }
+
     #certifications h2 {
         font-size: 1.7rem;
     }
 
     .cert-picture {
         height: 180px;
+    }
+
+    .contact-card {
+        width: 80%;
+        margin-left: 10px;
     }
 
     #contact-information h2 {

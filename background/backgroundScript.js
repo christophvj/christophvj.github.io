@@ -12,7 +12,20 @@ function resize() {
 window.addEventListener('resize', resize);
 
 // Background styling Settings
-const PARTICLE_COUNT = 100;
+let PARTICLE_COUNT;
+if (window.innerWidth <=480){
+    // Mobile
+    PARTICLE_COUNT = 30;
+}
+else if (window.innerWidth <= 768){
+    // Tablet
+    PARTICLE_COUNT = 55;
+}
+else{
+    // Desktop
+    PARTICLE_COUNT = 80;
+}
+
 const TEXT_COLOR = 'rgba(160, 200, 255, 0.8)';
 const LINE_COLOR = '160, 200, 255';
 const PARTICLE_LINE_DIST = 120;
@@ -71,7 +84,10 @@ class Particle {
         this.vy = (Math.random() - 0.5) * SPEED;
 
         this.value = randomSymbol();
-        this.size = Math.random() * 6 + 10;
+        this.size =
+            window.innerWidth <= 480 ? Math.random() * 3 + 4 : // Mobile size
+            window.innerWidth <= 768 ? Math.random() * 4 + 8 : // Table size
+            Math.random() * 6 + 10; // Desktop size
     }
 
     update() {
@@ -101,7 +117,6 @@ class Particle {
 
         ctx.fillText(this.value, this.x, this.y);
     }
-
 }
 
 let particles = [];
@@ -113,7 +128,6 @@ function initParticles() {
     for (let i = 0; i < PARTICLE_COUNT; i++) {
         particles.push(new Particle());
     }
-
 }
 
 resize();
@@ -142,11 +156,8 @@ function drawParticleLines() {
                 ctx.stroke();
 
             }
-
         }
-
     }
-
 }
 
 // Lines that connect to particles 
@@ -181,9 +192,7 @@ function drawMouseLines() {
         ctx.moveTo(mouse.x, mouse.y);
         ctx.lineTo(c.p.x, c.p.y);
         ctx.stroke();
-
     });
-
 }
 
 function animate() {
@@ -199,7 +208,6 @@ function animate() {
     drawMouseLines();
 
     requestAnimationFrame(animate);
-
 }
 
 animate();

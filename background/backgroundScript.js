@@ -1,8 +1,14 @@
 const canvas = document.getElementById('particle-canvas');
 const ctx = canvas.getContext('2d');
 
+// Store Convas dimensions
 let width, height;
 
+//=========================
+// Canvas Setup
+//=========================
+
+// Resize Canvas to current window
 function resize() {
     const dpr = window.devicePixelRatio || 1;
 
@@ -15,6 +21,7 @@ function resize() {
     canvas.style.width = width + "px";
     canvas.style.height = height + "px";
 
+    // Scale all particles to correct resolution
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
     initParticles();
@@ -22,7 +29,8 @@ function resize() {
 
 window.addEventListener('resize', resize);
 
-// Background styling Settings
+
+// Adjust number of particles based on screen
 let PARTICLE_COUNT;
 if (window.innerWidth <=480){
     // Mobile
@@ -37,6 +45,7 @@ else{
     PARTICLE_COUNT = 80;
 }
 
+// Customize particle
 const TEXT_COLOR = 'rgba(160, 200, 255, 0.8)';
 const LINE_COLOR = '160, 200, 255';
 const PARTICLE_LINE_DIST = 120;
@@ -55,7 +64,10 @@ function randomSymbol() {
     return CODE_SYMBOLS[Math.floor(Math.random() * CODE_SYMBOLS.length)];
 }
 
+
+//=========================
 // Mouse tracking
+//=========================
 const mouse = {
     x: null,
     y: null,
@@ -84,17 +96,25 @@ window.addEventListener('touchend', () => {
     mouse.active = false;
 });
 
+
+//=========================
 // Particle Class
+//=========================
 class Particle {
 
     constructor() {
+        // Random starting position
         this.x = Math.random() * width;
         this.y = Math.random() * height;
 
+        // Random movement direction
         this.vx = (Math.random() - 0.5) * SPEED;
         this.vy = (Math.random() - 0.5) * SPEED;
 
+        // Display random symbol
         this.value = randomSymbol();
+        
+        // Adjust particle quantity based on screen size
         this.size =
             window.innerWidth <= 480 ? Math.random() * 3 + 4 : // Mobile size
             window.innerWidth <= 768 ? Math.random() * 4 + 8 : // Table size
@@ -121,6 +141,7 @@ class Particle {
 
     draw() {
 
+        // Draw symbol
         ctx.font = `${this.size}px Poppins, monospace`;
         ctx.fillStyle = TEXT_COLOR;
         ctx.textAlign = "center";
@@ -130,8 +151,11 @@ class Particle {
     }
 }
 
+
+// Store every particle in the animation
 let particles = [];
 
+// Create new set of symbols
 function initParticles() {
 
     particles = [];
@@ -143,6 +167,12 @@ function initParticles() {
 
 resize();
 
+
+//=========================
+// Particle line connections
+//=========================
+
+// Draw lines between nearby particles
 function drawParticleLines() {
 
     for (let i = 0; i < particles.length; i++) {
@@ -156,6 +186,7 @@ function drawParticleLines() {
 
             if (dist < PARTICLE_LINE_DIST) {
 
+                // Fade line if particles move apart
                 const alpha = 1 - dist / PARTICLE_LINE_DIST;
 
                 ctx.strokeStyle = `rgba(${LINE_COLOR}, ${alpha * 0.35})`;
@@ -171,7 +202,11 @@ function drawParticleLines() {
     }
 }
 
-// Lines that connect to particles 
+//=========================
+// Mouse line Connections
+//=========================
+
+// Draw linew between mouse and particles
 function drawMouseLines() {
 
     if (!mouse.active || mouse.x === null) return;
@@ -194,6 +229,7 @@ function drawMouseLines() {
 
     candidates.forEach(c => {
 
+        // Fade line based on distance
         const alpha = 1 - c.dist / MOUSE_LINE_DIST;
 
         ctx.strokeStyle = `rgba(${LINE_COLOR}, ${alpha * 0.9})`;
@@ -206,6 +242,10 @@ function drawMouseLines() {
     });
 }
 
+
+//=========================
+// Animation Loop
+//=========================
 function animate() {
 
     ctx.clearRect(0, 0, width, height);

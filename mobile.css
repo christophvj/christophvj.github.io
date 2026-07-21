@@ -1,10 +1,5 @@
-
-/* Dedicated stylesheet for small mobile screens screens */
-
-
-
 /* ============================================================= */
-/* Tablets & large phones (768px)                                */
+/* Tablets & large phones (768px)*/
 /* ============================================================= */
 @media (max-width: 768px) {
 
@@ -296,7 +291,7 @@
 
 
 /* ============================================================= */
-/* Small phones (480px) */
+/* Phones (480px) */
 /* ============================================================= */
 @media (max-width: 480px) {
 
@@ -304,6 +299,9 @@
         display: none;
     }
 
+    /*==================================*/
+    /* Section Spacing */
+    /*==================================*/
     #home,
     #about,
     #timeline,
@@ -314,6 +312,9 @@
         padding: 40px 15px;
     }
 
+    /*==================================*/
+    /* Home Section */
+    /*==================================*/
     .home-text h1 {
         font-size: 1.6rem;
     }
@@ -332,6 +333,10 @@
         height: 160px;
     }
 
+
+    /*==================================*/
+    /* About Section */
+    /*==================================*/
     .about-text h2 {
         font-size: 1.7rem;
     }
@@ -346,25 +351,27 @@
     .about-infoBlocks .info-blocks:nth-child(2) {
         transform: translateY(1px);   /* Makes top right square level */
     }
+
     .info-blocks {
         padding: 10px 8px;
         min-height: 95px;
         border-radius: 10px;
     }
 
-    /* Heading */
     .info-blocks h3{
     font-size:0.8rem;
     margin-bottom:3px;
     }
 
-    /* Text */
     .info-blocks p{
     font-size:0.65rem;
     line-height:1.25;
     margin:1px 0;
     }
     
+    /*==================================*/
+    /* Timeline Section */
+    /*==================================*/
     #timeline {
         margin-left: 10%;
     }
@@ -390,6 +397,9 @@
     }
 
 
+    /*==================================*/
+    /* Project Section */
+    /*==================================*/
     #projects-showcase {
         width: 90%;
     }
@@ -401,6 +411,10 @@
         font-size: 1.2rem;
     }
 
+
+    /*==================================*/
+    /* Technical Skills Section */
+    /*==================================*/
     #technical-skills h2 {
         font-size: 1.7rem;
     }
@@ -419,6 +433,10 @@
         font-size: 34px;
     }
 
+
+    /*==================================*/
+    /* Certification Section */
+    /*==================================*/
     #certifications {
         margin-left: 35px;
         width: 80%;
@@ -432,6 +450,10 @@
         height: 180px;
     }
 
+
+    /*==================================*/
+    /* Contact Section */
+    /*==================================*/
     .contact-card {
         width: 80%;
         margin-left: 10px;

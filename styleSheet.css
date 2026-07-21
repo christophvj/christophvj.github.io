@@ -201,6 +201,7 @@ body {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
+    transform: translateY(31px);
 }
 
 .info-blocks {
@@ -655,110 +656,4 @@ body {
 
 .btnContact:hover {
     transform: translate(5px, -5px);
-}
-
-
-/*==================================*/
-/* Mobile Responsiveness */
-/*==================================*/
-@media (max-width: 768px) {
-
-    .navbar {
-        gap: 15px;
-        padding: 10px 15px;
-        max-width: 92vw;
-        overflow-x: auto;
-        white-space: nowrap;
-    }
-
-    .navbar a {
-        padding: 5px 8px;
-        font-size: 0.85rem;
-    }
-
-    #home {
-        flex-direction: column-reverse;
-        text-align: center;
-        margin-top: 140px;
-        padding: 40px 20px;
-    }
-
-    .home-text h1 {
-        font-size: 2rem;
-    }
-
-    .home-text h2 {
-        font-size: 1.4rem;
-    }
-
-    .home-buttonLinks {
-        justify-content: center;
-        flex-wrap: wrap;
-    }
-
-    .home-picture {
-        width: 220px;
-        height: 220px;
-    }
-
-    #about {
-        flex-direction: column;
-        padding: 40px 20px;
-        text-align: center;
-    }
-
-    .about-infoBlocks {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    #timeline {
-        padding: 0 20px;
-    }
-
-    #projects-showcase {
-        grid-template-columns: 1fr;
-        padding: 0 20px;
-    }
-
-    .tech-grid {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 0 20px;
-    }
-
-    .tech-block:nth-child(13),
-    .tech-block:nth-child(14) {
-        grid-column: auto;
-    }
-
-    .cert-grid {
-        grid-template-columns: 1fr;
-        padding: 0 20px;
-    }
-
-    .cert-card {
-        width: 100%;
-    }
-
-    .contact-grid {
-        grid-template-columns: 1fr;
-        padding: 0 20px;
-    }
-}
-
-@media (max-width: 480px) {
-    .home-text h1 {
-        font-size: 1.6rem;
-    }
-
-    .tech-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .about-infoBlocks {
-        grid-template-columns: 1fr;
-    }
-
-    .info-blocks {
-        width: 100%;
-    }
 }

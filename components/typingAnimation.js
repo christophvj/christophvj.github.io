@@ -1,6 +1,6 @@
 const words = [
     "Final-Year IT Student",
-    "New Upcomming Developer",
+    "New Upcoming Developer",
     "Problem Solver",
     "Trainee",
     "Final-Year IT Student"

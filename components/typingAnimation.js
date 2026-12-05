@@ -1,9 +1,8 @@
 const words = [
-    "Final-Year IT Student",
+    "BSc IT Graduate",
     "New Upcoming Developer",
     "Problem Solver",
     "Trainee",
-    "Final-Year IT Student"
 ];
 
 const typingText = document.getElementById("typing-text");

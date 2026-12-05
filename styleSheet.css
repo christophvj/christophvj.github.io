@@ -4,6 +4,28 @@ body {
     line-height: 1.6;
 }
 
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+body.scroll-reveal-enabled .reveal-on-scroll {
+    opacity: 0;
+    translate: 0 24px;
+    transition: opacity 650ms ease, translate 650ms ease;
+    transition-delay: var(--reveal-delay, 0ms);
+}
+
+body.scroll-reveal-enabled .reveal-on-scroll.is-revealed {
+    opacity: 1;
+    translate: 0 0;
+}
+
 
 /*==================================*/
 /* Top Navigationbar */
@@ -602,7 +624,8 @@ body {
 }
 
 .contact-grid {
-    width: 1200px;
+    width: 100%;
+    max-width: 1200px;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;

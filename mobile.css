@@ -199,6 +199,7 @@
     }
 
     .tech-grid {
+        width: 100%;
         grid-template-columns: repeat(3, 1fr);
         gap: 15px;
     }
@@ -275,6 +276,10 @@
         gap: 20px;
     }
 
+    .contact-grid > a {
+        min-width: 0;
+    }
+
     .contact-card {
         padding: 20px;
     }
@@ -286,6 +291,9 @@
     .btnContact {
         font-size: 0.9rem;
         padding: 0.7em 1.6em;
+        max-width: 100%;
+        white-space: normal;
+        overflow-wrap: anywhere;
     }
 }
 
@@ -421,7 +429,7 @@
 
     .tech-grid {
         grid-template-columns: repeat(2, 1fr);
-        margin-right: 27px;
+        margin-right: 0;
         gap: 12px;
     }
 
@@ -438,8 +446,8 @@
     /* Certification Section */
     /*==================================*/
     #certifications {
-        margin-left: 35px;
-        width: 80%;
+        margin-left: 0;
+        width: 100%;
     }
 
     #certifications h2 {
@@ -455,8 +463,8 @@
     /* Contact Section */
     /*==================================*/
     .contact-card {
-        width: 80%;
-        margin-left: 10px;
+        width: 100%;
+        margin-left: 0;
     }
 
     #contact-information h2 {

@@ -1,6 +1,6 @@
 // Download CV button
 document.getElementById("btnCV").addEventListener("click", function () {
-    window.open("images/ChristophVanJaarsveldCV.pdf", "_blank");
+    window.open("images/ChristophVanJaarsveld_CV.pdf", "_blank");
 });
 
 // GitHub button

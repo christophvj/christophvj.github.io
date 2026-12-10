@@ -221,21 +221,26 @@ body.scroll-reveal-enabled .reveal-on-scroll.is-revealed {
 /*==================================*/
 .about-infoBlocks {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    flex: 0 1 460px;
+    width: min(100%, 460px);
+    min-width: 0;
     transform: translateY(31px);
 }
 
 .info-blocks {
-    width: 220px;
-    height: 180px;
+    width: 100%;
+    min-width: 0;
+    min-height: 180px;
     display: flex;
     flex-direction: column;
+    justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 20px;
+    padding: 18px 14px;
     border-radius: 20px;
-    overflow: hidden;
+    overflow-wrap: anywhere;
 
     background: #111827;
     border: 1px solid rgba(255, 255, 255, 0.08);
@@ -263,11 +268,15 @@ body.scroll-reveal-enabled .reveal-on-scroll.is-revealed {
 .info-blocks h3 {
     color: #CBD5E1;
     font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 0 0 8px;
 }
 
 .info-blocks p {
     color: #F8FAFC;
     font-size: 1.05rem;
+    line-height: 1.45;
+    margin: 0;
 }
 
 
@@ -404,15 +413,81 @@ body.scroll-reveal-enabled .reveal-on-scroll.is-revealed {
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-top: 4px solid #F3C301;
     border-radius:  20px;
-    padding: 30px;
+    padding: 0;
     text-align: left;
     display: flex;
     flex-direction: column;
+    overflow: hidden;
+}
+
+.project-preview {
+    position: relative;
+    aspect-ratio: 2 / 1;
+    overflow: hidden;
+    background: radial-gradient(ellipse at center, #182432 0%, #111827 80%);
+}
+
+.project-preview::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+    pointer-events: none;
+    background: linear-gradient(to bottom, transparent 55%, #111827 100%);
+}
+
+.project-preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 450ms ease;
+}
+
+.project-preview--calculator {
+    background: radial-gradient(ellipse at center, #1B3546 0%, #111827 72%);
+}
+
+.project-preview--calculator img {
+    object-fit: contain;
+    padding: 10px 0 0;
+}
+
+.project-preview--zoom img {
+    transform: scale(1.25);
+}
+
+.project-preview--zoom::after {
+    background: linear-gradient(to bottom, transparent 88%, rgba(17, 24, 39, 0.2) 100%);
+}
+
+.project-preview--network img {
+    transform: scale(1.5);
+}
+
+.project:hover .project-preview:not(.project-preview--zoom) img {
+    transform: scale(1.035);
+}
+
+.project:hover .project-preview--zoom img {
+    transform: scale(1.3);
+}
+
+.project:hover .project-preview--network img {
+    transform: scale(1.55);
+}
+
+.project-content {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 0 30px 30px;
 }
 
 .project h3 {
     font-size: 1.7rem;
     color:#F8FAFC;
+    margin-top: 0;
     margin-bottom: 15px;
 }
 
@@ -440,6 +515,24 @@ body.scroll-reveal-enabled .reveal-on-scroll.is-revealed {
 
 .btnProject:hover {
     transform: translate(5px, -5px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-preview img {
+        transition: none;
+    }
+
+    .project:hover .project-preview:not(.project-preview--zoom) img {
+        transform: none;
+    }
+
+    .project:hover .project-preview--zoom img {
+        transform: scale(1.25);
+    }
+
+    .project:hover .project-preview--network img {
+        transform: scale(1.5);
+    }
 }
 
 
@@ -679,4 +772,38 @@ body.scroll-reveal-enabled .reveal-on-scroll.is-revealed {
 
 .btnContact:hover {
     transform: translate(5px, -5px);
+}
+
+.buttons,
+.btnProject,
+.btnContact {
+    background-color: #0F766E;
+    border-color: #2DD4BF;
+    box-shadow: -5px 5px 0 #F3C301;
+    color: #fff;
+}
+
+.buttons:hover,
+.btnProject:hover,
+.btnContact:hover {
+    background-color: #115E59;
+}
+
+#timeline h2 {
+    width: fit-content;
+}
+
+.about-text h2::after,
+#timeline h2::after,
+#projects-showcase h2::after,
+#technical-skills h2::after,
+#certifications h2::after,
+#contact-information h2::after {
+    content: "";
+    display: block;
+    width: 130px;
+    height: 4px;
+    margin: 4px auto 0;
+    border-radius: 999px;
+    background: #2DD4BF;
 }

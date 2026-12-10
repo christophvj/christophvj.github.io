@@ -16,12 +16,12 @@
 </head>
 <body>
 
-    <!-- Impliment Background  -->
+    <!-- Implement Background -->
     <canvas id="particle-canvas"></canvas>
     
     <!-- Navigation Bar -->
     <nav class="navbar">
-        <a href="#home" class="><span class="nav-label">Home</span></a>
+        <a href="#home"><span class="nav-label">Home</span></a>
         <a href="#about"><span class="nav-label">About</span></a>
         <a href="#timeline"><span class="nav-label">Timeline</span></a>
         <a href="#projects-showcase"><span class="nav-label">Projects</span></a>
@@ -38,7 +38,7 @@
                     <h2>a <span id="typing-text"></span></h2>
                     <p>Final-year BSc Information Technology student specializing in Computer Science and
                         Information Systems. Passionate about software development and all things technology.
-                        Currently expanding my skills through hands-on projects, university coursework, and Acumatica training.
+                        Currently expanding my skills through hands-on projects and university coursework.
                     </p>
                 </div>
                 <div class="home-buttonLinks">
@@ -59,15 +59,16 @@
             <!-- About left section-->
             <div class="about-text">
                 <h2>About Me</h2>
-                <p>My interest in technology started with gaming, which naturally grew into a curiosity 
-                    about how software is designed and built. That curiosity inspired me to pursue a degree 
-                    in Information Technology and continues to motivate me today. I enjoy solving problems 
-                    through code and take pride in developing clean, well-structured solutions. Whether I'm 
-                    working on a university project or exploring something new in my own time, I enjoy learning, 
-                    building, and turning ideas into practical applications. </br></br>
+                <p>My interest in technology started through gaming, which eventually led me to become interested
+                    in how software and applications are actually built. This interest is what led me to study
+                    Information Technology, and I've enjoyed exploring the field ever since. I enjoy programming,
+                    working through problems, and learning new things. Whether it's through university projects
+                    or working on something in my own time, I always enjoy the opportunity to improve my skills
+                    and try something new.</br></br>
 
-                    Outside of technology, I enjoy playing golf, tennis, squash, and fishing, as well as spending 
-                    time with friends and family. I also enjoy music and like playing the guitar in my free time.
+                    Outside of technology, I enjoy playing golf, tennis and squash, as well as fishing. I also
+                    enjoy spending time with friends and family. Music is another very big interest of mine, and I enjoy
+                    playing guitar in my free time.
                 </p>
             </div>
 
@@ -92,7 +93,7 @@
                 <div class="info-blocks">
                     <i class="fa-solid fa-briefcase icon"></i>
                     <h3>Currently</h3>
-                    <p>AppSolve - Junior Trainee</p>
+                    <p>Seeking new opportunities</p>
                 </div>
             </div>
         </div>
@@ -138,8 +139,7 @@
                         <li>Databases</li>
                         <li>Operating Systems</li>
                         <li>Computer Networks</li>
-                        <li>Junior Trainee @ APPSolve</li>
-                        <li>Acumatica Development</li>
+                        <li>BSc IT Graduate</li>
                     </ul>
                 </div>
             </div>
@@ -150,37 +150,57 @@
         <div id="projects-showcase">
             <h2>Projects Showcase</h2>
             <div class="project">
-                <h3>Calculator</h3>
-                <p>Developed a desktop calculator application using C# and Windows Forms, featuring both basic and advanced mathematical operations.
-                    The application includes dynamic display scaling, calculation history, input validation, and comprehensive error handling to provide
-                    a reliable user experience.
-                </p>
-                <button id="btnGitCalc" class="btnProject">GitHub</button>
+                <div class="project-preview project-preview--calculator">
+                    <img src="images/Calculator.png" alt="Calculator application showing a completed calculation" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <h3>Calculator</h3>
+                    <p>Developed a desktop calculator application using C# and Windows Forms, featuring both basic and advanced mathematical operations.
+                        The application includes dynamic display scaling, calculation history, input validation, and comprehensive error handling to provide
+                        a reliable user experience.
+                    </p>
+                    <button id="btnGitCalc" class="btnProject">GitHub</button>
+                </div>
             </div>
             <div class="project">
-                <h3>Tic Tac Toe Game</h3>
-                <p>Developed a local two player Tic Tac Toe desktop game using C# and Windows Forms, featuring
-                   turn-based gameplay, automatic win and draw detection, persistent score tracking, and intuitive game controls. The project
-                   demonstrates object-oriented programming principles, event-driven development and structured game logic.
-                </p>
-                <button id="btnGitTicTac" class="btnProject">GitHub</button>
+                <div class="project-preview">
+                    <img src="images/TicTacToe.png" alt="Tic Tac Toe game board with player scores and game controls" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <h3>Tic Tac Toe Game</h3>
+                    <p>Developed a local two player Tic Tac Toe desktop game using C# and Windows Forms, featuring
+                       turn-based gameplay, automatic win and draw detection, persistent score tracking, and intuitive game controls. The project
+                       demonstrates object-oriented programming principles, event-driven development and structured game logic.
+                    </p>
+                    <button id="btnGitTicTac" class="btnProject">GitHub</button>
+                </div>
             </div>
             <div class="project">
-                <h3>Network Planner</h3>
-                <p>Developed Network Planner, a web-based IP addressing toolkit using C# and ASP.NET Web Forms. The
-                   application streamlines subnet calculations, VLSM network planning and binary IP visualization through an intuitive, terminal-inspired
-                   interface, demonstrating strong knowledge of networking concepts and backend application development.
-                </p>
-                <button id="btnGitNetwork" class="btnProject">GitHub</button>
+                <div class="project-preview project-preview--zoom project-preview--network">
+                    <img src="images/SubnetCalc.png" alt="Network Planner subnet calculator displaying network address results" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <h3>Network Planner</h3>
+                    <p>Developed Network Planner, a web-based IP addressing toolkit using C# and ASP.NET Web Forms. The
+                       application streamlines subnet calculations, VLSM network planning and binary IP visualization through an intuitive, terminal-inspired
+                       interface, demonstrating strong knowledge of networking concepts and backend application development.
+                    </p>
+                    <button id="btnGitNetwork" class="btnProject">GitHub</button>
+                </div>
             </div>
             <div class="project">
-                <h3>Paws & Claws Rescue</h3>
-                <p>Led a team in designing and developing a relational database system for a fictional animal rescue organization,
-                   translating business requirements into a scalable database solution. The project involved database modeling,
-                   normalization, Oracle SQL implementation, performance optimization and complex querying to support efficient data
-                   management and reporting.
-                </p>
-                <button id="btnGitPawsClaws" class="btnProject">GitHub</button>
+                <div class="project-preview project-preview--zoom project-preview--paws">
+                    <img src="images/PawsClawsSql.png" alt="SQL queries for the Paws and Claws Rescue database project" loading="lazy">
+                </div>
+                <div class="project-content">
+                    <h3>Paws & Claws Rescue</h3>
+                    <p>Led a team in designing and developing a relational database system for a fictional animal rescue organization,
+                       translating business requirements into a scalable database solution. The project involved database modeling,
+                       normalization, Oracle SQL implementation, performance optimization and complex querying to support efficient data
+                       management and reporting.
+                    </p>
+                    <button id="btnGitPawsClaws" class="btnProject">GitHub</button>
+                </div>
             </div>
         </div>
 
